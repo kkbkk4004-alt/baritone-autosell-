@@ -1,7 +1,7 @@
 plugins {
     // Minecraft 1.21.x is still obfuscated, so the "-remap" Loom variant is the right one.
     // (For Minecraft 26.1+ this becomes 'net.fabricmc.fabric-loom' - see README.)
-    id 'net.fabricmc.fabric-loom-remap' version "${project.loom_version}"
+    id 'net.fabricmc.fabric-loom-remap' version "${loom_version}"
 }
 
 version = project.mod_version
